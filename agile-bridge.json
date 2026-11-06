@@ -1,0 +1,123 @@
+{
+  "id": "agile-bridge",
+  "title": "The Agile Island Bridge",
+  "tagline": "Experience why waterfall handoffs fail and rapid feedback loops win.",
+  "category": "Agile & Teamwork",
+  "minPlayers": 4,
+  "maxPlayers": 24,
+  "estimatedDurationMinutes": 20,
+  "bannerColor": "from-cyan-600 via-indigo-600 to-teal-700",
+  "icon": "🌉",
+  "description": "Two island communities urgently require a connecting bridge. However, the client’s requirements keep shifting, architects can only speak in diagrams, and builders must execute with limited resources. This simulation delivers an unforgettable lesson in agile iteration vs waterfall silos.",
+  "roles": [
+    {
+      "id": "client",
+      "name": "The Visionary Client",
+      "badge": "💼",
+      "color": "#06b6d4",
+      "publicDescription": "Provides funding and initial user requirements.",
+      "secretBriefing": "Your board of directors keeps changing priorities! In Sprint 1, you want a pedestrian walkway. In Sprint 2, you suddenly demand heavy rail cargo lanes!",
+      "objectives": [
+        "Ensure the final delivered bridge handles surprise commercial cargo.",
+        "Never approve a design without challenging at least one specification."
+      ]
+    },
+    {
+      "id": "architect",
+      "name": "The Chief Architect",
+      "badge": "📐",
+      "color": "#8b5cf6",
+      "publicDescription": "Translates client wishes into technical specifications.",
+      "secretBriefing": "You love complex, elegant engineering. You secretly despise cutting corners and will resist builder requests to simplify structural geometry.",
+      "objectives": [
+        "Maintain high aesthetic and structural integrity standards.",
+        "Act as the sole communication link between Client and Builders."
+      ]
+    },
+    {
+      "id": "builder",
+      "name": "The Lead Builder",
+      "badge": "🔨",
+      "color": "#f97316",
+      "publicDescription": "Executes physical construction and manages concrete/steel constraints.",
+      "secretBriefing": "Your material supply chain is delayed. You cannot build what the architect originally designed without a 40% reduction in scope or immediate overtime.",
+      "objectives": [
+        "Deliver a functioning span within strict resource budgets.",
+        "Push back on unrealistic scope creep."
+      ]
+    },
+    {
+      "id": "quality-auditor",
+      "name": "The Safety & Quality Auditor",
+      "badge": "🔍",
+      "color": "#10b981",
+      "publicDescription": "Conducts safety inspections and compliance audits.",
+      "secretBriefing": "You hold absolute veto power. If safety margins drop below standard, you must halt construction regardless of budget or deadlines.",
+      "objectives": [
+        "Enforce environmental and load-bearing safety protocols.",
+        "Verify every sprint delivery against certified checklists."
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "sprint-1-reqs",
+      "title": "Sprint 1: The Initial Handover (Waterfall Trap)",
+      "subtitle": "Client explains specifications to Architect; Architect instructs Builders.",
+      "durationSeconds": 240,
+      "hostInstructions": "Enforce strict communication rules: Builders CANNOT speak directly to the Client. All communication must funnel through the Architect!",
+      "participantInstructions": "Follow the designated communication protocol. Submit your sprint commitment.",
+      "action": {
+        "type": "text_submission",
+        "prompt": "Submit your department’s Sprint 1 specification or question:",
+        "placeholder": "Enter specifications or constraints..."
+      }
+    },
+    {
+      "id": "scope-creep",
+      "title": "Sprint 2: The Mid-Project Pivot",
+      "subtitle": "The Client’s board issues a radical scope change: Rail freight addition!",
+      "durationSeconds": 240,
+      "hostInstructions": "Drop the bombshell! Read the scope change alert. Watch the Architect and Builder scramble to adapt under time pressure.",
+      "participantInstructions": "How does your role respond to the sudden scope change? Choose your adaptation strategy.",
+      "action": {
+        "type": "dilemma",
+        "prompt": "Select your team’s adaptation strategy for the freight pivot:",
+        "options": [
+          "Reject the change: Stick to the original signed contract (Pure Waterfall)",
+          "Absorb the change: Cut non-essential features and re-architect immediately (Agile Pivot)",
+          "Demand 2x budget & extended deadline before touching the blueprint"
+        ]
+      }
+    },
+    {
+      "id": "retrospective",
+      "title": "Sprint 3: The Integrated Sprint Review",
+      "subtitle": "All roles break communication barriers and inspect the final outcome together.",
+      "durationSeconds": 180,
+      "hostInstructions": "Remove all communication restrictions! Invite everyone into an open agile retrospective.",
+      "participantInstructions": "Inspect the delivered design against client expectations and safety checklists.",
+      "action": {
+        "type": "none",
+        "prompt": "Participate in the joint inspection."
+      }
+    }
+  ],
+  "debrief": {
+    "overview": "The Island Bridge vividly demonstrates the friction of telephone-game handoffs, late-stage scope shifts, and the immense power of direct cross-functional communication.",
+    "reflectionQuestions": [
+      "How did it feel when the client could only talk to the architect, and builders were kept in the dark?",
+      "What happened when the mid-project pivot occurred? Who felt the most pressure?",
+      "How would this project have progressed if all four roles sat together in daily standups from Day 1?"
+    ],
+    "keyTakeaways": [
+      "Individuals and Interactions over Processes and Tools: Direct conversations prevent costly misunderstandings.",
+      "Responding to Change over Following a Plan: Change is inevitable; agile contracts and architectures embrace adaptation.",
+      "Frequent Delivery Beats Grand Unveiling: Early feedback loops catch flawed assumptions before they become fatal."
+    ],
+    "facilitatorTips": [
+      "Ask the builders to describe how frustrating it was waiting for architectural handoffs.",
+      "Tie this to the team’s current sprint cadence and client feedback mechanisms."
+    ]
+  }
+}

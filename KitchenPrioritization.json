@@ -1,0 +1,121 @@
+{
+  "id": "custom-1793830224393-375g",
+  "title": "Kitchen Prioritization",
+  "tagline": "Get your dream kitchen for your house",
+  "description": "A group of friends buy a loft together, but the kitchen needs remodelling.",
+  "category": "Agile & Teamwork",
+  "minPlayers": 4,
+  "maxPlayers": 18,
+  "estimatedDurationMinutes": 25,
+  "bannerColor": "from-amber-600 via-rose-600 to-purple-800",
+  "icon": "🎯",
+  "isCustom": true,
+  "roles": [
+    {
+      "id": "role-1",
+      "name": "The Chef",
+      "badge": "👑",
+      "color": "#6366f1",
+      "publicDescription": "Participant",
+      "secretBriefing": "You are a hobby chef, but are still dreaming of one day starting your own restaurant.",
+      "objectives": []
+    },
+    {
+      "id": "role-2",
+      "name": "The Devil’s Advocate",
+      "badge": "🛡️",
+      "color": "#f43f5e",
+      "publicDescription": "Participant",
+      "secretBriefing": "You always order takeout. You hate cooking",
+      "objectives": []
+    },
+    {
+      "id": "role-1793830576596",
+      "name": "Gadget lover",
+      "badge": "🧑‍💼",
+      "color": "#3b82f6",
+      "publicDescription": "Participant",
+      "secretBriefing": "You want crazy gadgets, sometimes useless",
+      "objectives": [
+        "electric corkscrew; electric can opener;"
+      ]
+    },
+    {
+      "id": "role-1793830658028",
+      "name": "Italian Design",
+      "badge": "🧑‍💼",
+      "color": "#3b82f6",
+      "publicDescription": "Participant",
+      "secretBriefing": "You want expensive materials, gold faucets, designer coffee mugs",
+      "objectives": [
+        "marble countertop"
+      ]
+    },
+    {
+      "id": "role-1793830730155",
+      "name": "Barista",
+      "badge": "🧑‍💼",
+      "color": "#3b82f6",
+      "publicDescription": "Participant",
+      "secretBriefing": "You are a coffee lover, otherwise you're ok with everything as long as you can make your perfect espresso",
+      "objectives": [
+        "Barista quality espresso machine"
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "phase-1",
+      "title": "Step 1: Briefing & Alignment",
+      "subtitle": "Review secret briefing and form your opening strategy.",
+      "durationSeconds": 120,
+      "hostInstructions": "Explain the mission context and invite everyone to inspect their secret cards.",
+      "participantInstructions": "Examine your secret instructions and prepare your initial stance.",
+      "action": {
+        "type": "none",
+        "prompt": "Review your role card."
+      }
+    },
+    {
+      "id": "phase-2",
+      "title": "Step 2: Ideation & Deliberation",
+      "subtitle": "Submit perspectives and debate options.",
+      "durationSeconds": 240,
+      "hostInstructions": "Open discussion. Ensure all participants contribute through their assigned role lens.",
+      "participantInstructions": "Submit your most important kitchen items",
+      "action": {
+        "type": "text_submission",
+        "prompt": "Enter your proposal :",
+        "placeholder": "Type your point here..."
+      }
+    },
+    {
+      "id": "phase-1793831189426",
+      "title": "Step 3: Action Phase",
+      "subtitle": "Describe the phase goal in one sentence.",
+      "durationSeconds": 180,
+      "hostInstructions": "Facilitator instructions for pacing and directing the room.",
+      "participantInstructions": "Instructions displayed on participant screens.",
+      "action": {
+        "type": "dilemma",
+        "prompt": "Enter your response:"
+      }
+    }
+  ],
+  "debrief": {
+    "overview": "This activity helps teams examine hidden incentives, peer communication, and cross-functional alignment.",
+    "reflectionQuestions": [
+      "What was the hardest part about fulfilling your secret goal while collaborating?",
+      "How did trust and communication evolve during the exercise?",
+      "How does this simulation relate to our day-to-day work challenges?"
+    ],
+    "keyTakeaways": [
+      "Alignment on shared goals prevents defensive silo behaviors.",
+      "Hidden agendas cause friction unless psychological safety is cultivated."
+    ],
+    "facilitatorTips": [
+      "Ask the quietest role to share what was on their secret card first.",
+      "Bridge the game insights to actual organizational initiatives."
+    ]
+  }
+}

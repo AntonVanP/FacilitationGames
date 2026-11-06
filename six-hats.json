@@ -1,0 +1,155 @@
+{
+  "id": "six-hats",
+  "title": "Six Thinking Hats: Strategic Innovation",
+  "tagline": "Deconstruct a tough challenge from 6 cognitive perspectives to eliminate groupthink.",
+  "category": "Creativity",
+  "minPlayers": 6,
+  "maxPlayers": 30,
+  "estimatedDurationMinutes": 30,
+  "bannerColor": "from-blue-600 via-emerald-600 to-amber-600",
+  "icon": "🎩",
+  "description": "Based on Edward de Bono’s legendary Six Thinking Hats framework. The team must tackle a major challenge (e.g., launching an AI disruption or radical product overhaul). Each participant is assigned a specific cognitive hat and must debate strictly from that perspective before synthesizing a bulletproof strategy.",
+  "roles": [
+    {
+      "id": "white-hat",
+      "name": "White Hat (Facts & Data)",
+      "badge": "📊",
+      "color": "#f8fafc",
+      "publicDescription": "Objective, neutral, and data-driven. Focuses on information needed vs known.",
+      "secretBriefing": "Stick strictly to verifiable facts, data gaps, numbers, and objective realities. Reject opinions or emotional arguments without hard metrics.",
+      "objectives": [
+        "Highlight missing data and objective constraints.",
+        "Keep the team grounded in measurable facts."
+      ]
+    },
+    {
+      "id": "red-hat",
+      "name": "Red Hat (Emotion & Gut Feeling)",
+      "badge": "❤️",
+      "color": "#ef4444",
+      "publicDescription": "Intuitive, gut-feeling, customer sentiment, and unvetted emotions.",
+      "secretBriefing": "Express how customers, employees, or stakeholders will FEEL. Do not justify your emotions with logic—state your pure instinct and visceral reactions.",
+      "objectives": [
+        "Voice unexpressed fears, excitement, and instincts.",
+        "Represent customer empathy and emotional resonance."
+      ]
+    },
+    {
+      "id": "black-hat",
+      "name": "Black Hat (Risk & Devil’s Advocate)",
+      "badge": "🛡️",
+      "color": "#334155",
+      "publicDescription": "Critical judgment, caution, legal risks, vulnerabilities, and worst-case scenarios.",
+      "secretBriefing": "Your job is to spot fatal flaws, security hazards, budget blowouts, and why this could fail miserably. Protect the company from blind optimism!",
+      "objectives": [
+        "Identify top 3 critical risks and regulatory hurdles.",
+        "Challenge assumptions ruthlessly but constructively."
+      ]
+    },
+    {
+      "id": "yellow-hat",
+      "name": "Yellow Hat (Optimism & Value)",
+      "badge": "☀️",
+      "color": "#eab308",
+      "publicDescription": "Positive vision, high-yield opportunities, long-term upside, and feasibility.",
+      "secretBriefing": "Focus relentlessly on the best-case outcomes, unlocked value, competitive edge, and why this bold move will succeed.",
+      "objectives": [
+        "Articulate the transformative payoff and silver linings.",
+        "Counteract cynicism with actionable opportunities."
+      ]
+    },
+    {
+      "id": "green-hat",
+      "name": "Green Hat (Creative Provocateur)",
+      "badge": "💡",
+      "color": "#22c55e",
+      "publicDescription": "Wild ideas, disruptive alternatives, lateral leaps, and unconventional thinking.",
+      "secretBriefing": "Break conventional rules. Propose crazy ideas, lateral crossovers, and bold \"what if\" experiments that nobody else dare suggest.",
+      "objectives": [
+        "Propose at least two unconventional or disruptive angles.",
+        "Spark fresh thinking beyond the status quo."
+      ]
+    },
+    {
+      "id": "blue-hat",
+      "name": "Blue Hat (Process & Conductor)",
+      "badge": "🧠",
+      "color": "#3b82f6",
+      "publicDescription": "Orchestrator, synthesis master, keeps time, and structures the final consensus.",
+      "secretBriefing": "You manage the conversation flow. Ensure all hats get equal airtime, summarize emerging patterns, and drive toward clear next steps.",
+      "objectives": [
+        "Synthesize conflicting perspectives into a coherent plan.",
+        "Prevent participants from slipping out of character."
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "framing",
+      "title": "Step 1: Problem Briefing & Hat Embodiment",
+      "subtitle": "Understand the strategic challenge and adopt your hat’s mindset.",
+      "durationSeconds": 180,
+      "hostInstructions": "Present the challenge statement to the room (e.g., \"How should our organization adopt generative AI over the next 12 months?\"). Remind everyone to embody their assigned hat 100%.",
+      "participantInstructions": "Read the challenge statement and review your hat’s core perspective. Formulate your opening argument exclusively through your hat’s lens.",
+      "action": {
+        "type": "none",
+        "prompt": "Absorb the challenge through your designated cognitive perspective."
+      }
+    },
+    {
+      "id": "ideation",
+      "title": "Step 2: Perspective Idea Generation",
+      "subtitle": "Submit your top ideas, risks, or observations strictly through your assigned hat.",
+      "durationSeconds": 300,
+      "hostInstructions": "Encourage participants to submit concise, punchy cards matching their hat color. Watch the live submission wall populate on your screen.",
+      "participantInstructions": "Submit your top insights through your hat lens. What does your hat demand the team pay attention to?",
+      "action": {
+        "type": "text_submission",
+        "prompt": "Enter your perspective note (e.g. Fact, Gut Feeling, Risk, Idea, or Benefit):",
+        "placeholder": "Type your perspective here..."
+      }
+    },
+    {
+      "id": "voting",
+      "title": "Step 3: Multi-Perspective Priority Dot Voting",
+      "subtitle": "Vote on the most critical cards submitted across all hat categories.",
+      "durationSeconds": 240,
+      "hostInstructions": "Open voting. Participants have 3 dot votes each to cast on the most important points across ALL hats.",
+      "participantInstructions": "Review the team submissions. Cast your 3 dot votes on the points that MUST be included in the final roadmap.",
+      "action": {
+        "type": "dot_voting",
+        "prompt": "Cast your 3 votes on the top insights across the room:",
+        "maxVotes": 3
+      }
+    },
+    {
+      "id": "synthesis",
+      "title": "Step 4: Blue Hat Action Plan Synthesis",
+      "subtitle": "Assemble the final balanced solution integrating all perspectives.",
+      "durationSeconds": 300,
+      "hostInstructions": "Ask the Blue Hats to lead the room discussion, turning the highest-voted points into 3 concrete immediate action items.",
+      "participantInstructions": "Collaborate with the Blue Hats to refine the final 3 consensus action steps.",
+      "action": {
+        "type": "none",
+        "prompt": "Participate in the live synthesis discussion."
+      }
+    }
+  ],
+  "debrief": {
+    "overview": "Six Thinking Hats prevents emotional hijack and departmental territorialism by forcing structured cognitive rotation.",
+    "reflectionQuestions": [
+      "How did it feel being forced to argue from a perspective that wasn’t your natural instinct?",
+      "Did the Black Hat (Risk) prevent a bad mistake, or did it risk stifling the Green Hat (Creative)? How do you balance both?",
+      "In daily meetings, which hat is usually over-represented, and which hat is consistently silenced?"
+    ],
+    "keyTakeaways": [
+      "Separation of Ego from Argument: When everyone plays an assigned role, critique feels constructive rather than personal.",
+      "Parallel Thinking vs. Argumentation: Instead of debating A vs B, the entire room explores the same angle together.",
+      "Balanced Decisions: A robust decision requires fact (White), feeling (Red), risk (Black), optimism (Yellow), creativity (Green), and governance (Blue)."
+    ],
+    "facilitatorTips": [
+      "Point out when participants accidentally broke character during the exercise.",
+      "Highlight how quiet participants were empowered by having a dedicated role."
+    ]
+  }
+}

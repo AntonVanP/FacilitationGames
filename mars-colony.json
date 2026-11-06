@@ -1,0 +1,190 @@
+{
+  "id": "mars-colony",
+  "title": "Mars Colony: Resource Crisis",
+  "tagline": "Negotiate under pressure, manage hidden agendas, and prevent colony collapse.",
+  "category": "Negotiation",
+  "minPlayers": 3,
+  "maxPlayers": 20,
+  "estimatedDurationMinutes": 25,
+  "bannerColor": "from-amber-600 via-rose-600 to-purple-800",
+  "icon": "🚀",
+  "description": "Year 2042 on Mars Colony Base Alpha. A solar radiation storm has damaged auxiliary power and life-support modules. Each department head holds vital resources, but everyone has private survival quotas and secret instructions. Will the team collaborate for collective survival, or will departmental silos cause a catastrophe?",
+  "roles": [
+    {
+      "id": "oxygen-engineer",
+      "name": "Oxygen & Scrubbing Chief",
+      "badge": "💨",
+      "color": "#38bdf8",
+      "publicDescription": "Oversees the atmospheric scrubbers and oxygen generation plant.",
+      "secretBriefing": "Your primary sector scrubber has a micro-leak. You need at least 14 O2 tokens by the end of the simulation. Distrust the Power Grid Tech—they cut power to your pumps last week!",
+      "startingResources": {
+        "Oxygen": 16,
+        "Power": 2,
+        "Water": 4,
+        "Meds": 1
+      },
+      "objectives": [
+        "End the session with at least 14 Oxygen tokens.",
+        "Secure at least 6 Power tokens to keep backup scrubbers online."
+      ]
+    },
+    {
+      "id": "hydroponics-farmer",
+      "name": "Hydroponics & Agriculture Lead",
+      "badge": "🌱",
+      "color": "#4ade80",
+      "publicDescription": "Manages the greenhouse domes producing food and recycled water.",
+      "secretBriefing": "The crops are wilting due to heat. You need 12 Water and 8 Power tokens immediately. The Colony Governor promised you emergency reserves that never materialized.",
+      "startingResources": {
+        "Oxygen": 3,
+        "Power": 3,
+        "Water": 15,
+        "Meds": 2
+      },
+      "objectives": [
+        "Maintain at least 12 Water tokens for crop preservation.",
+        "Acquire at least 8 Power tokens to keep UV lamps active."
+      ]
+    },
+    {
+      "id": "power-tech",
+      "name": "Nuclear & Grid Engineer",
+      "badge": "⚡",
+      "color": "#facc15",
+      "publicDescription": "Controls the fission reactor and power battery distribution lines.",
+      "secretBriefing": "Reactor core #2 is overheating. You must stockpile at least 14 Power tokens and 6 Water tokens for cooling loops. Do not give away power cheaply!",
+      "startingResources": {
+        "Oxygen": 2,
+        "Power": 18,
+        "Water": 3,
+        "Meds": 1
+      },
+      "objectives": [
+        "Retain at least 14 Power tokens to prevent emergency shutdown.",
+        "Acquire 6 Water tokens for cooling exchangers."
+      ]
+    },
+    {
+      "id": "medical-officer",
+      "name": "Chief Medical Officer",
+      "badge": "💊",
+      "color": "#f43f5e",
+      "publicDescription": "Oversees triage, quarantine, and crew health in the central infirmary.",
+      "secretBriefing": "Five crew members are in critical condition following the storm. If you do not have at least 10 Meds, 6 Oxygen, and 6 Water, you will be forced to enact triage protocol Alpha.",
+      "startingResources": {
+        "Oxygen": 3,
+        "Power": 2,
+        "Water": 3,
+        "Meds": 16
+      },
+      "objectives": [
+        "Retain at least 10 Meds tokens.",
+        "Secure 6 Oxygen and 6 Water tokens for ICU patients."
+      ]
+    },
+    {
+      "id": "colony-governor",
+      "name": "Colony Governor",
+      "badge": "🏛️",
+      "color": "#a855f7",
+      "publicDescription": "Commander accountable to Earth Mission Control for overall colony survival.",
+      "secretBriefing": "Earth Mission Control informed you that if any single department falls below 5 vital tokens, the colony mission is deemed a failure and your contract is revoked. You must enforce balance!",
+      "startingResources": {
+        "Oxygen": 5,
+        "Power": 5,
+        "Water": 5,
+        "Meds": 5
+      },
+      "objectives": [
+        "Ensure NO department ends with less than 5 of their primary resource.",
+        "Keep your personal reserve above 16 total tokens of any kind."
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "briefing",
+      "title": "Cycle 1: Damage Assessment & Secrets",
+      "subtitle": "Review your role card, hidden quotas, and starting resources.",
+      "durationSeconds": 120,
+      "hostInstructions": "Introduce the scenario. Instruct participants to read their secret briefings carefully. Remind them that other players do not know their secret quotas!",
+      "participantInstructions": "Review your starting resource inventory and secret briefing card below. Plan your negotiation strategy before trading opens.",
+      "action": {
+        "type": "none",
+        "prompt": "Familiarize yourself with your objectives and inventory."
+      }
+    },
+    {
+      "id": "trade-1",
+      "title": "Cycle 2: Bilateral Department Trades",
+      "subtitle": "Open negotiation floor—propose and accept resource exchanges.",
+      "durationSeconds": 300,
+      "hostInstructions": "Announce that the trading floor is now OPEN. Watch for players who form sub-alliances or hoard critical resources. Keep the time pressure visible!",
+      "participantInstructions": "Select another player from the trade list, choose resources to offer and request, and propose trades to reach your secret quotas.",
+      "action": {
+        "type": "resource_trade",
+        "prompt": "Propose and accept resource trades to fulfill your role objectives.",
+        "tradeableResources": [
+          "Oxygen",
+          "Power",
+          "Water",
+          "Meds"
+        ]
+      }
+    },
+    {
+      "id": "crisis-event",
+      "title": "Cycle 3: Solar Flare Breach (Crisis Decision)",
+      "subtitle": "An unexpected solar pulse strikes Dome 4! Collective sacrifice or individual defense?",
+      "durationSeconds": 180,
+      "hostInstructions": "Dramatic alert! Read the crisis prompt to the room. Each player must secretly decide whether to contribute resources to the common shield or fortify their personal sector.",
+      "participantInstructions": "Crisis Dilemma: Will you donate 2 Power and 2 Oxygen to the Colony Emergency Shield, or keep them to protect your own sector score?",
+      "action": {
+        "type": "dilemma",
+        "prompt": "Select your emergency action during the solar flare breach:",
+        "options": [
+          "Donate 2 Power & 2 Oxygen to the Common Shield (Cooperative)",
+          "Fortify my department and keep all resources (Protective)",
+          "Divert resources to assist the Medical Ward (Altruistic)"
+        ]
+      }
+    },
+    {
+      "id": "final-trade",
+      "title": "Cycle 4: Final Trade & Emergency Synthesis",
+      "subtitle": "Last chance to balance the life support grid before inspection.",
+      "durationSeconds": 240,
+      "hostInstructions": "Final 4 minutes! Encourage rapid deal-making. Warn them that after this step, the colony audit reveals all secrets and scores.",
+      "participantInstructions": "Make your final trades. When the timer expires, the status of every department and the colony as a whole will be calculated.",
+      "action": {
+        "type": "resource_trade",
+        "prompt": "Execute your final emergency exchanges before life-support systems lock.",
+        "tradeableResources": [
+          "Oxygen",
+          "Power",
+          "Water",
+          "Meds"
+        ]
+      }
+    }
+  ],
+  "debrief": {
+    "overview": "The Mars Colony simulation highlights how hidden individual incentives, information silos, and stress affect team cooperation in high-stakes environments.",
+    "reflectionQuestions": [
+      "When did you notice a conflict between your personal secret quota and the colony’s collective survival?",
+      "How did trust (or lack of trust) evolve as the timer ticked down?",
+      "Did anyone hoard resources, and what was the ripple effect on other departments?",
+      "How does this mirror real-world organizational silos (e.g. Sales vs Engineering vs Compliance)?"
+    ],
+    "keyTakeaways": [
+      "Win-Win vs. Zero-Sum: Optimization of individual metrics often sub-optimizes the entire organization.",
+      "Psychological Safety & Transparency: Concealing vulnerabilities creates artificial scarcity and paranoia.",
+      "Crisis Behavior: Under high time pressure, humans naturally regress to protecting their own silo unless strong shared vision is established."
+    ],
+    "facilitatorTips": [
+      "Call on the Governor first to share their perspective on trying to manage conflicting demands.",
+      "Ask the Medical Officer and Oxygen Chief to reveal what they secretly kept hidden.",
+      "Relate the simulation directly to the client company’s cross-functional challenges."
+    ]
+  }
+}
