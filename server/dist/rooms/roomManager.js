@@ -1,6 +1,7 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.roomManager = exports.RoomManager = void 0;
+const beerGameEngine_1 = require("../games/beerGameEngine");
 class RoomManager {
     rooms = new Map();
     timerInterval = null;
@@ -117,6 +118,15 @@ class RoomManager {
         this.assignRoles(room);
         room.status = 'playing';
         room.currentPhaseIndex = 0;
+        // Initialize Beer Game simulation state if playing the MIT Beer Game
+        if (room.game.id === 'beer-game') {
+            const roleMap = {};
+            for (const p of Object.values(room.players)) {
+                if (p.roleId)
+                    roleMap[p.roleId] = { id: p.id, name: p.name };
+            }
+            room.beerGame = (0, beerGameEngine_1.initializeSupplyChain)(roleMap);
+        }
         const firstPhase = room.game.phases[0];
         const duration = firstPhase?.durationSeconds || 0;
         room.timer = {
